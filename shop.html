@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Smart Tech</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="/">Smart Tech</a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="/">Home</a></li>
+                <li><a href="shop.html">Shop</a></li>
+                  <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li class="cart-icon"><a href="cart.html">🛒</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="shop-container">
+        <h2>Our Products</h2>
+        <div class="filter-bar">
+            <label for="sort-by">Sort By:</label>
+            <select id="sort-by">
+                <option value="default">Default</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+            </select>
+        </div>
+        <div id="product-list" class="product-grid">
+            </div>
+    </main>
+
+   <footer>
+        <div class="footer-content">
+            <section id="about">
+            <div class="footer-section about">
+                <h3>About Us</h3>
+                <p>We are a leading e-commerce store offering the best electronics and accessories. Customer satisfaction is our top priority.</p>
+            </div>
+            </section>
+            <div class="footer-section links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                </ul>
+            </div>
+            <section id="contact">
+            <div class="footer-section contact">
+                <h3>Contact Info</h3>
+                <p>Email: ali@gmail.com</p>
+                <p>Phone: +923317194006</p>
+            </div>
+            </section>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2025 Smart Tech. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
